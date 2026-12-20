@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+testenv/
+build/
+dist/
+*.spec
+*.log
+.env
+Thumbs.db
+desktop.ini
